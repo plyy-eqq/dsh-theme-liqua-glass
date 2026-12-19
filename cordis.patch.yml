@@ -1,0 +1,4 @@
+# 澄光 · Liqua Glass — installs its browser half as a client-only UI theme.
+- insert:
+    - id: theme-liqua-glass
+      name: 'dsh-theme-liqua-glass'

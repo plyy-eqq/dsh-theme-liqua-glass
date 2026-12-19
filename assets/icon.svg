@@ -1,0 +1,107 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">澄光 · Liqua Glass</title>
+  <desc id="desc">A luminous frosted-glass panel and a clear glass bubble floating over silver mist and clear light.</desc>
+  <defs>
+    <linearGradient id="bg" x1="70" y1="20" x2="450" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FBFCFD"/>
+      <stop offset=".40" stop-color="#D6DBE2"/>
+      <stop offset=".72" stop-color="#C9CFD8"/>
+      <stop offset="1" stop-color="#ECEFF3"/>
+    </linearGradient>
+    <radialGradient id="ice" cx="0" cy="0" r="1" gradientTransform="translate(92 82) rotate(42) scale(255)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".86"/>
+      <stop offset=".48" stop-color="#BEC6D1" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#BEC6D1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="0" cy="0" r="1" gradientTransform="translate(440 438) rotate(-135) scale(245)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9EA7B4" stop-opacity=".68"/>
+      <stop offset=".56" stop-color="#AEB6C1" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#AEB6C1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mint" cx="0" cy="0" r="1" gradientTransform="translate(90 470) rotate(-45) scale(190)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B8C0CA" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#B8C0CA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="105" y1="135" x2="365" y2="385" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".88"/>
+      <stop offset=".32" stop-color="#FFFFFF" stop-opacity=".45"/>
+      <stop offset=".66" stop-color="#ECF0F4" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="105" y1="145" x2="365" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".98"/>
+      <stop offset=".28" stop-color="#FFFFFF" stop-opacity=".36"/>
+      <stop offset=".62" stop-color="#FFFFFF" stop-opacity=".72"/>
+      <stop offset=".84" stop-color="#C8D0DA" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#BFC7D2" stop-opacity=".72"/>
+    </linearGradient>
+    <linearGradient id="panelRefract" x1="132" y1="166" x2="355" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".66"/>
+      <stop offset=".5" stop-color="#BFC7D1" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#B1B9C4" stop-opacity=".42"/>
+    </linearGradient>
+    <radialGradient id="bubble" cx="0" cy="0" r="1" gradientTransform="translate(317 228) rotate(53) scale(110)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".86"/>
+      <stop offset=".28" stop-color="#FFFFFF" stop-opacity=".38"/>
+      <stop offset=".64" stop-color="#D1D7DF" stop-opacity=".20"/>
+      <stop offset=".88" stop-color="#C3CAD4" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".74"/>
+    </radialGradient>
+    <filter id="shadow" x="20" y="60" width="472" height="430" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#262C35" flood-opacity=".28"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#FFFFFF" flood-opacity=".28"/>
+    </filter>
+    <filter id="bubbleShadow" x="236" y="164" width="238" height="238" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#262C35" flood-opacity=".30"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#FFFFFF" flood-opacity=".36"/>
+    </filter>
+    <filter id="causticBlur" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <clipPath id="squircle">
+      <rect x="20" y="20" width="472" height="472" rx="122"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect x="20" y="20" width="472" height="472" fill="url(#bg)"/>
+    <rect x="20" y="20" width="472" height="472" fill="url(#ice)"/>
+    <rect x="20" y="20" width="472" height="472" fill="url(#iris)"/>
+    <rect x="20" y="20" width="472" height="472" fill="url(#mint)"/>
+
+    <!-- Soft light travelling behind the glass -->
+    <path d="M8 318 C122 242 218 262 312 307 C395 347 454 308 520 268" fill="none" stroke="#FFFFFF" stroke-opacity=".50" stroke-width="24" filter="url(#softBlur)"/>
+    <path d="M-20 166 C88 108 192 134 286 180 C382 226 443 194 538 138" fill="none" stroke="#A6B0BD" stroke-opacity=".38" stroke-width="18" filter="url(#softBlur)"/>
+    <path d="M42 472 C150 420 222 424 310 445 C390 464 444 440 504 402" fill="none" stroke="#B1B8C2" stroke-opacity=".44" stroke-width="22" filter="url(#softBlur)"/>
+
+    <!-- Frosted panel -->
+    <g filter="url(#shadow)">
+      <rect x="94" y="136" width="286" height="242" rx="80" fill="url(#glass)" stroke="url(#rim)" stroke-width="3"/>
+      <rect x="106" y="148" width="262" height="218" rx="69" fill="none" stroke="url(#panelRefract)" stroke-width="1.5"/>
+      <path d="M138 190 C158 163 198 157 250 158 C273 158 295 160 311 168" fill="none" stroke="#FFFFFF" stroke-opacity=".92" stroke-width="8" stroke-linecap="round"/>
+      <path d="M123 300 C120 326 134 348 157 360" fill="none" stroke="#D0D6DE" stroke-opacity=".70" stroke-width="4" stroke-linecap="round"/>
+      <path d="M315 348 C288 352 262 348 246 339" fill="none" stroke="#FFFFFF" stroke-opacity=".42" stroke-width="3" stroke-linecap="round"/>
+      <path d="M142 348 C170 364 213 370 251 369" fill="none" stroke="#B5BBC4" stroke-opacity=".38" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- A clear lens floating in front of the panel -->
+    <g filter="url(#bubbleShadow)">
+      <circle cx="350" cy="282" r="72" fill="url(#bubble)" stroke="url(#rim)" stroke-width="2.5"/>
+      <ellipse cx="325" cy="254" rx="25" ry="14" transform="rotate(-34 325 254)" fill="#FFFFFF" fill-opacity=".80"/>
+      <circle cx="311" cy="273" r="4" fill="#FFFFFF" fill-opacity=".72"/>
+      <path d="M394 311 C386 333 364 347 339 347" fill="none" stroke="#D9DEE5" stroke-opacity=".68" stroke-width="3" stroke-linecap="round"/>
+      <path d="M300 309 C302 291 313 279 328 272" fill="none" stroke="#BEC7D2" stroke-opacity=".64" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Refracted light pooling below the glass -->
+    <path d="M124 411 C200 440 313 440 381 404" fill="none" stroke="#FFFFFF" stroke-opacity=".78" stroke-width="10" stroke-linecap="round" filter="url(#causticBlur)"/>
+    <path d="M143 416 C212 438 294 438 352 414" fill="none" stroke="#C2CAD5" stroke-opacity=".55" stroke-width="4" stroke-linecap="round" filter="url(#causticBlur)"/>
+
+    <!-- Inner rim of the app-icon surface -->
+    <rect x="21.5" y="21.5" width="469" height="469" rx="120.5" fill="none" stroke="#FFFFFF" stroke-opacity=".78" stroke-width="3"/>
+    <path d="M54 119 C67 74 103 42 150 31" fill="none" stroke="#FFFFFF" stroke-opacity=".68" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

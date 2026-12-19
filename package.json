@@ -1,0 +1,62 @@
+{
+  "name": "dsh-theme-liqua-glass",
+  "version": "1.1.5",
+  "description": "澄光 · Liqua Glass — 为 DeepSeek Harness 打造的 Silver 液态玻璃主题。无色银玻璃、毛玻璃筛选栏、透出桌面的轻盈层次。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "icon": "assets/icon.svg",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/plyy-eqq/dsh-theme-liqua-glass.git"
+  },
+  "homepage": "https://github.com/plyy-eqq/dsh-theme-liqua-glass#readme",
+  "bugs": {
+    "url": "https://github.com/plyy-eqq/dsh-theme-liqua-glass/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "liquid-glass",
+    "liqua-glass"
+  ],
+  "files": [
+    "lib",
+    "assets",
+    "docs",
+    "README.md",
+    "README.en.md",
+    "DESIGN.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "screenshots.json",
+    "cordis.patch.yml"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-0 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}
