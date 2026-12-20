@@ -1,19 +1,27 @@
 <div align="center">
   <img src="docs/previews/icon.png" width="112" alt="Liqua Glass silver frosted glass icon">
-  <h1>Liqua Glass · 澄光 <sup>v1.2</sup></h1>
-  <p><strong>A silver Liquid Glass theme for DeepSeek Harness.</strong><br>No hue — only light, mist, transparency and depth.</p>
+  <h1>Liqua Glass · 澄光 <sup>v1.2.2</sup></h1>
+  <p><strong>A silver Liquid Glass theme for DeepSeek Harness.</strong><br>No blue, no violet — only silver, mist and rim light. Now the glass slides, folds, and lets your desktop show through.</p>
   <p><a href="README.md">简体中文</a> · <a href="DESIGN.md">Design notes (中文)</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
 > Independent community theme. Not affiliated with Apple; no Apple assets or code are included. iOS 26 / Liquid Glass is referenced only as an optical design direction.
 
-## What changed in v1.1
+## Latest release — v1.2.2 highlights
 
-- **Achromatic glass.** Removed every blue and violet tint. The palette is now white, mist grey, silver and graphite; highlights and shadows are purely neutral.
-- **Real desktop translucency on Windows.** The host half of the plugin fades the primary Electron window to 240/255 with `WS_EX_LAYERED`, so the desktop wallpaper shows faintly behind the app. The helper waits up to 90 seconds for the main window on cold start, then re-verifies alpha for an 18-second settle period so a late, recreated or reset window is handled automatically without toggling the plugin. Disabling it cancels any waiter and restores the original `0x200100` style. The helper never captures, records or reads screen contents.
-- **Frosted plugin filter bar.** The sticky plugin header (full header at rest and compact strip when scrolled) is a properly rounded frosted card using `--lg-filter-bg` + `backdrop-filter: blur(28px)`. No content bleeds through the tabs and all four corners match. The glass sheet extends 20px beyond the measured heading/tabs on both sides and 18px below, so titles, tabs and actions get generous breathing room without disturbing DSH's layout measurements.
-- **Sliding liquid-glass tab lens.** The conversation views (`对话 / 轨迹 / 上下文`) share one frosted pill that springs between the real active button and stretches slightly with its changing width. A transparent optical cap adds a curved crown highlight, lower caustic crescent, side rims and inset ring, while the active label grows to `1.075×` as it settles into the lens. It follows clicks, resize, mounting and overflow-menu state, and cleans up when disabled. Since v1.2.0 the plugin manager's `已安装 / 插件市场 / 发现` tabs dress DSH's own SegmentedTabs indicator with the same optical glass finish, and the automation page's `已开启 / 已暂停 / 已结束 / 全部` filters use a measured travelling lens inside a matching frosted track while retaining DSH's native buttons and ARIA state.
-- **Neutral silver icon and refreshed previews.**
+More than a recolour: a complete liquid-glass layer for DeepSeek Harness.
+
+| Experience | What's in v1.2.2 |
+| --- | --- |
+| Look | **Neutral silver glass.** Every blue and violet tint is gone; only white, mist grey, silver and graphite remain, with white-alpha rim light. Includes the Light “Daylight” and Dark “Night Passage” palettes. |
+| Desktop | **Faint desktop translucency on Windows.** The primary window uses a 240/255 alpha layer, applied automatically after launch even when the window appears late. Disabling the theme restores the original window style. |
+| Tabs and filters | **Sliding liquid lens.** Conversation tabs (`对话 / 轨迹 / 上下文`), plugin-manager tabs (`已安装 / 插件市场 / 发现`) and automation filters (`已开启 / 已暂停 / 已结束 / 全部`) share one frosted optical pill that glides, stretches to the tab width, shows a curved crown highlight and gently magnifies the active label. |
+| Filter bar | **Frosted plugin header.** A fully rounded glass card that stays consistent and readable at rest and while stuck at the top when scrolling. |
+| Workspace | **Liquid vertical fold.** Expanding a workspace lets its session rows pour downward; collapsing condenses them upward under a passing glass lens. DSH still owns the final expanded state. |
+| Precision | **Aligned to native controls.** Fixed the tab label sitting high, the native hover layer peeking out below plugin rows, and glass extending past the left/right edge of selected and hovered controls. Generous spacing around the plugin title and tabs. |
+| Icon | Neutral silver glass icon plus refreshed light and dark live captures. |
+
+Release history: v1.0 launched with ice-blue and lavender glass; v1.1 removed colour, added the frosted filter bar and desktop translucency; v1.1.3–v1.2.2 added the sliding lens, workspace fold and boundary refinements. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 ## Preview
 
@@ -39,7 +47,7 @@ See [DESIGN.md](DESIGN.md) for tokens and the maintenance map (Chinese).
 
 ## Install and develop
 
-The current DSH profile already has v1.2 installed and enabled. Keep `lib/`, `assets/` and `scripts/` together when installing elsewhere; `lib/` is prebuilt. **Windows desktop translucency requires `lib/windows-glass.ps1`.**
+The current DSH profile already has the latest **v1.2.2** installed and enabled. Keep `lib/`, `assets/` and `scripts/` together when installing elsewhere; `lib/` is prebuilt. **Windows desktop translucency requires `lib/windows-glass.ps1`.**
 
 ```bash
 cd dsh-theme-liqua-glass
