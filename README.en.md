@@ -1,17 +1,17 @@
 <div align="center">
   <img src="docs/previews/icon.png" width="112" alt="Liqua Glass silver frosted glass icon">
-  <h1>Liqua Glass · 澄光 <sup>v1.2.2</sup></h1>
+  <h1>Liqua Glass · 澄光 <sup>v1.2.3</sup></h1>
   <p><strong>A silver Liquid Glass theme for DeepSeek Harness.</strong><br>No blue, no violet — only silver, mist and rim light. Now the glass slides, folds, and lets your desktop show through.</p>
   <p><a href="README.md">简体中文</a> · <a href="DESIGN.md">Design notes (中文)</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
 > Independent community theme. Not affiliated with Apple; no Apple assets or code are included. iOS 26 / Liquid Glass is referenced only as an optical design direction.
 
-## Latest release — v1.2.2 highlights
+## Latest release — v1.2.3 highlights
 
 More than a recolour: a complete liquid-glass layer for DeepSeek Harness.
 
-| Experience | What's in v1.2.2 |
+| Experience | What's in v1.2.3 |
 | --- | --- |
 | Look | **Neutral silver glass.** Every blue and violet tint is gone; only white, mist grey, silver and graphite remain, with white-alpha rim light. Includes the Light “Daylight” and Dark “Night Passage” palettes. |
 | Desktop | **Faint desktop translucency on Windows.** The primary window uses a 240/255 alpha layer, applied automatically after launch even when the window appears late. Disabling the theme restores the original window style. |
@@ -19,9 +19,10 @@ More than a recolour: a complete liquid-glass layer for DeepSeek Harness.
 | Filter bar | **Frosted plugin header.** A fully rounded glass card that stays consistent and readable at rest and while stuck at the top when scrolling. |
 | Workspace | **Liquid vertical fold.** Expanding a workspace lets its session rows pour downward; collapsing condenses them upward under a passing glass lens. DSH still owns the final expanded state. |
 | Precision | **Aligned to native controls.** Fixed the tab label sitting high, the native hover layer peeking out below plugin rows, and glass extending past the left/right edge of selected and hovered controls. Generous spacing around the plugin title and tabs. |
+| Edge finish | **No divider line.** Removed the hard hairline between the sidebar and the conversation header while keeping the original v1.2.2 floating rounded header, spacing and layout untouched. |
 | Icon | Neutral silver glass icon plus refreshed light and dark live captures. |
 
-Release history: v1.0 launched with ice-blue and lavender glass; v1.1 removed colour, added the frosted filter bar and desktop translucency; v1.1.3–v1.2.2 added the sliding lens, workspace fold and boundary refinements. See [CHANGELOG.md](CHANGELOG.md) for details.
+Release history: v1.0 launched with ice-blue and lavender glass; v1.1 removed colour, added the frosted filter bar and desktop translucency; v1.1.3–v1.2.3 added the sliding lens, workspace fold and boundary refinements. See [CHANGELOG.md](CHANGELOG.md) for details.
 
 ## Preview
 
@@ -47,7 +48,7 @@ See [DESIGN.md](DESIGN.md) for tokens and the maintenance map (Chinese).
 
 ## Install and develop
 
-The current DSH profile already has the latest **v1.2.2** installed and enabled. Keep `lib/`, `assets/` and `scripts/` together when installing elsewhere; `lib/` is prebuilt. **Windows desktop translucency requires `lib/windows-glass.ps1`.**
+The current DSH profile already has the latest **v1.2.3** installed and enabled. Keep `lib/`, `assets/` and `scripts/` together when installing elsewhere; `lib/` is prebuilt. **Windows desktop translucency requires `lib/windows-glass.ps1`.**
 
 ```bash
 cd dsh-theme-liqua-glass

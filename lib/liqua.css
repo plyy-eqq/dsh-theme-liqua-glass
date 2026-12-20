@@ -282,7 +282,7 @@ html[data-windows-titlebar] [class$="_frame"][data-rightbar-collapsed]::before {
 [class$="_frame"][data-rightbar-collapsed] > [class$="_sidebarCol"] { background: transparent !important; }
 [class$="_frame"][data-rightbar-collapsed] > [class$="_centerCol"] {
   background: transparent !important;
-  border-left: 1px solid var(--lg-hairline);
+  border-left: 0 !important;
 }
 [class$="_frame"][data-rightbar-collapsed] > [class$="_rightbarCol"] {
   background: var(--lg-rail-bg) !important;
@@ -304,10 +304,9 @@ html[data-windows-titlebar] [class$="_frame"][data-rightbar-collapsed]::before {
   position: relative;
   z-index: 0;
   background: var(--lg-rail-bg) !important;
-  border-right: 1px solid var(--lg-rim-soft) !important;
+  border-right: 0 !important;
   box-shadow:
     inset 0 1px 0 var(--lg-rim),
-    inset -1px 0 0 var(--lg-hairline),
     14px 0 44px -32px var(--lg-shadow-ink);
 }
 .wtg9ga_root::before {
@@ -352,7 +351,6 @@ html[data-windows-titlebar] .wtg9ga_root .wtg9ga_toggle:hover {
 html[data-windows-titlebar] .wtg9ga_root::before { display: none; }
 html[data-windows-titlebar] .wtg9ga_root {
   box-shadow:
-    inset -1px 0 0 var(--lg-hairline),
     14px 0 44px -32px var(--lg-shadow-ink);
 }
 .wtg9ga_newSession {

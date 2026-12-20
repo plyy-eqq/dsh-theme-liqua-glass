@@ -2,6 +2,12 @@
 
 All notable changes to 澄光 · Liqua Glass are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.2.3] — 2026-12-20
+
+### Fixed
+
+- **Removed the hard vertical divider between the sidebar and the conversation header.** The straight hairline came from three stacked rules (the sidebar's right border, its inset right rim, and the center column's left border). Removing them keeps the original v1.2.2 layout, rounded header and margins intact, while the top area no longer shows a straight line that conflicts with the rounded glass frames on either side.
+
 ## [1.2.2] — 2026-12-20
 
 ### Fixed
