@@ -2,6 +2,53 @@
 
 All notable changes to 澄光 · Liqua Glass are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.2.2] — 2026-12-20
+
+### Fixed
+
+- **Glass pills now stop exactly at the native control bounds.** DSH's sidebar rows carry `border-inline: 3px solid transparent` with `background-clip: padding-box`; our `background` shorthand was resetting the clip to `border-box`, leaking the active/hover glass 3px left and right. Session and workspace rows now keep `background-clip: padding-box`, matching the native control exactly.
+- Removed the small outward hover/selected box-shadows on plugin cards and the selected session row. Depth now comes from inset rims, sheen and the frosted fill only, so nothing (including soft shadow) extends past the glass on any side.
+
+## [1.2.1] — 2026-12-20
+
+### Fixed
+
+- **A second button no longer peeks out from under plugin rows.** DSH paints its own `:hover` / `:active` fill on the full-width native `li.card.cardLink`, while the glass face is an inset `cardHead`. On hover the native pill used to extend past the glass edge, especially below it. The native control keeps its semantics, keyboard focus and click target, but its background is now transparent; hover is expressed only by the inner glass surface (brighter rim, crown highlight and soft contact shadow).
+- **Sidebar glass no longer lets desktop icons bleed through a selected row.** The desktop translucency is still visible across the main canvas; the sidebar gradient is now nearly opaque (`.97 → .95` in light, `.97 → .955` in dark) so wallpaper/icon contrast cannot draw a stray second outline at the bottom-left of a session pill.
+
+## [1.2.0] — 2026-12-20
+
+### Added
+
+- **Liquid lens for plugin manager and automation filters.** The plugin manager's `已安装 / 插件市场 / 发现` SegmentedTabs now turn DSH's own sliding indicator into the same frosted glass lens used by conversation tabs, with a white optical crown, lower caustic, silver rim and a spring-overshoot glide. The automation page's `已开启 / 已暂停 / 已结束 / 全部` plain status buttons now live in a matching 999px frosted track; a new runtime helper measures the `aria-pressed` button into `--lg-filter-x/y/w/h` and paints the travelling lens behind the real labels. Both keep DSH's native click, keyboard and ARIA state, work in light and dark palettes, and clean up their listeners, observers, variables and inline styles when disabled. Lens motion is skipped under `prefers-reduced-motion`.
+
+## [1.1.9] — 2026-12-20
+
+### Added
+
+- **Liquid workspace fold.** Expanding or collapsing a workspace in the sidebar is now a vertical glass transition. Session rows stretch and compress subtly as they pour downward or condense upward, while a temporary frosted lens with a curved highlight and contact shadow sweeps the changing rows. The group header itself stays still. Movement uses compositor transforms and opacity only; works in light and dark palettes and is skipped under `prefers-reduced-motion`.
+- DSH remains the owner of the expanded state. Collapse holds the native toggle for the 420ms glass fold, then consumes the row's own React click handler so the final state is still the real sidebar state; expansion uses a single next-frame measurement of DSH's newly laid-out rows. All observers, animations, inline styles and the temporary lens are removed on disable.
+
+## [1.1.8] — 2026-12-20
+
+### Fixed
+
+- **Active glass tab sitting above its track.** DSH's stock `.tab` reserves hit area with `margin: -10px 0 0; padding-top: 10px`. Theme v1.1.x reduced the padding but kept the negative margin, so both the label box and the measured lens were lifted above the pill track. `.an3WzG_tab` now resets `margin: 0`; the real button, centred label, magnified active label and sliding lens now share the same 25px box inside the 33px frosted track.
+- Reverted the v1.1.7 extra 4px row margin: the tab strip keeps DSH's stock 10px gap below the title (the earlier adjustment addressed the wrong element).
+
+## [1.1.7] — 2026-12-20
+
+### Fixed
+
+- **Conversation tab row sitting too high.** Raised `.an3WzG_tabs`' top margin from DSH's stock 10px to 14px so the glass buttons sit lower and read optically centred beneath the title. The header grows with the row, preserving the existing bottom breathing room; the sliding lens keeps using measured offsets and is unaffected.
+
+## [1.1.6] — 2026-12-20
+
+### Fixed
+
+- **Desktop translucency on cold start.** The Windows companion's previous 12-second, one-shot wait could expire before DSH had shown a titled main window, so the first launch after a restart stayed opaque until the plugin was toggled. The helper now waits up to 90 seconds for the Electron window, then verifies and re-applies alpha for an 18-second settle period if Electron recreates or resets the window. Disabling the plugin cancels a pending waiter and restores the original window style.
+- Added an optional diagnostics log at `%TEMP%\liqua-glass.log` (timing only: owner PID, hwnd, timeout/apply state; no screen or window contents).
+
 ## [1.1.5] — 2026-12-19
 
 ### Fixed
